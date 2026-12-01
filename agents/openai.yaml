@@ -1,0 +1,4 @@
+interface:
+  display_name: "动态动漫"
+  short_description: "把新照片画成手绘循环动图，让前中远景里每个能自然运动的对象都有清晰动作"
+  default_prompt: "用 $dongtai-dongman 把这张图画成手绘循环动图，让画里每个能自然运动的对象都动起来，幅度清晰可见。"
